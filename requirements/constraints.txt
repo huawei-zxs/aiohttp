@@ -35,7 +35,7 @@ async-timeout==5.0.1 ; python_version < "3.11"
     #   valkey
 attrs==26.1.0
     # via aiohttp
-babel==2.18.0
+babel==2.19.0
     # via sphinx
 backports-asyncio-runner==1.2.0
     # via pytest-asyncio
